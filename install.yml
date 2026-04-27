@@ -1,0 +1,12 @@
+- name: Install nginx and php
+  hosts: servers
+  become: yes
+
+  tasks:
+    - name: Install nginx and php
+      apt:
+        name:
+          - nginx
+          - php
+        state: present
+        update_cache: yes
